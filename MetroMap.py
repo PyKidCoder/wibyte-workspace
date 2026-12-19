@@ -33,9 +33,9 @@ r_stn = 6
 for stn in stn_sL:
   if stn != stn_sL[-1]:
     c.create_line(x_s, y_s, x_s + d_stn, y_s, fill = 'DarkOrange')
-c.create_oval(x_s - r_stn, y_s - r_stn, x_s + r_stn, y_s + r_stn, fill = 'DarkOrange')
-c.create_text(x_s, y_s + 30, text = stn, fill = 'DarkOrange', font = ('Helvetica 6 bold'))
-x_s = x_s + d_stn
+  c.create_oval(x_s - r_stn, y_s - r_stn, x_s + r_stn, y_s + r_stn, fill = 'DarkOrange')
+  c.create_text(x_s, y_s + 30, text = stn, fill = 'DarkOrange', font = ('Helvetica 6 bold'))
+  x_s = x_s + d_stn
 
 
 stn_pL = ['District court', 'Shivaji nagar', 'RBI', 'Savetribai phule university', 'Sakal nagar', 'Baner Gaon', 'Balewadi phata']
